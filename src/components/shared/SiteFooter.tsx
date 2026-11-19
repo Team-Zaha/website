@@ -33,9 +33,7 @@ export function SiteFooter({ dark = false }: { dark?: boolean }) {
               développement web. Société agréée Crédit Impôt Innovation.
             </p>
             <address className={`mt-4 text-sm not-italic ${muted}`}>
-              {LEGAL.street}
-              <br />
-              {LEGAL.postalCode} {LEGAL.city}, France
+              {LEGAL.city}, France
             </address>
           </div>
 

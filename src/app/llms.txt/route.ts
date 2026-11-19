@@ -20,7 +20,7 @@ export function GET() {
 - Raison sociale : ${LEGAL.name}, ${LEGAL.form}, capital ${LEGAL.capital}
 - SIREN : ${LEGAL.sirenDisplay}
 - Code NAF : ${LEGAL.naf} — ${LEGAL.nafLabel}
-- Siège : ${LEGAL.street}, ${LEGAL.postalCode} ${LEGAL.city}, France
+- Siège : ${LEGAL.city}, France
 - Fondation : juillet 2020, par ${LEGAL.director} (ingénieur web, 18+ ans d'expérience)
 - Contact : ${CONTACT_EMAIL}
 

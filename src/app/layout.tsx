@@ -97,8 +97,6 @@ const organizationJsonLd = {
   },
   address: {
     "@type": "PostalAddress",
-    streetAddress: LEGAL.street,
-    postalCode: LEGAL.postalCode,
     addressLocality: LEGAL.city,
     addressCountry: "FR",
   },

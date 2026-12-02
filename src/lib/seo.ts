@@ -28,8 +28,7 @@ export const LEGAL = {
   vat: "FR09887514982",
   naf: "6202A",
   nafLabel: "Conseil en systèmes et logiciels informatiques",
-  street: "138 avenue des Frères Lumière",
-  postalCode: "69008",
+  /** Ville seule : la rue et le code postal vivent dans la page mentions légales. */
   city: "Lyon",
   director: "Yann Lombard",
 } as const;

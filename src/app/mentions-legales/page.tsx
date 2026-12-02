@@ -8,6 +8,8 @@ import { LandingLayout } from "@/components/shared/LandingLayout";
  * LEGAL : cet objet est importé par le footer client et finirait dans le
  * JavaScript de toutes les pages.
  */
+/** Rue et code postal du siège : hors de LEGAL pour la même raison. */
+const SIEGE = { street: "138 avenue des Frères Lumière", postalCode: "69008" };
 const TELEPHONE = "+33 7 62 57 81 99";
 const TELEPHONE_HREF = `tel:${TELEPHONE.replace(/\s/g, "")}`;
 
@@ -54,7 +56,7 @@ export default function MentionsLegalesPage() {
           </p>
           <ul className="space-y-1">
             <li>
-              Siège social : {LEGAL.street}, {LEGAL.postalCode} {LEGAL.city},
+              Siège social : {SIEGE.street}, {SIEGE.postalCode} {LEGAL.city},
               France
             </li>
             <li>
